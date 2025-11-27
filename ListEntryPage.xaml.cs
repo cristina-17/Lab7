@@ -1,6 +1,5 @@
 using IsailaCristinaLab7.Models;
-using System;
-using Microsoft.Maui.Controls;
+
 
 namespace IsailaCristinaLab7;
 
